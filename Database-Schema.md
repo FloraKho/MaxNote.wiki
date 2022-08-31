@@ -1,4 +1,4 @@
-<img width="1193" alt="Screen Shot 2022-08-01 at 17 40 08" src="https://user-images.githubusercontent.com/91162637/182267740-81e2cf41-3066-4318-a502-f23fb07d5d93.png">
+<img width="1028" alt="Screen Shot 2022-08-31 at 10 08 38" src="https://user-images.githubusercontent.com/91162637/187738570-a869b3d2-eed8-4cf7-9365-407454c4a11a.png">
 
 [Link](https://drawsql.app/pepperdine/diagrams/maxnote#)
 
