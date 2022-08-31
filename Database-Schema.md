@@ -35,25 +35,3 @@
 
 * `user_id` references `Users` table
 * A user has many notes, notebooks belong to a user
-
-# Tags
-| column name | data type   | details               |
-|-------------|-------------|-----------------------|
-| id          | integer     | primary key, not null |
-| tag_name    | varchar(50) | not null              |
-| user_id     | integer     | foreign key, not null |
-
-* `user_id` references `Users` table
-* a user can create many tagName, tags belong to user
-
-# Note_Tags
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| tag_id       | integer   | foreign key,not null  |
-| note_id      | integer   | foreign key, not null |
-
-* `tag_id` references `Tags` table
-* `note_id` references `Notes` table
-* Tag has many notes, note belong to many tags. Tags and Notes are many to many relationship.
