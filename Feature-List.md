@@ -20,10 +20,10 @@
 - Search function will search all the text related to a note to find it: the title, and the tags(if applicable)
 
 # Rich-text editing
-- Maxnote is not just basic text. We will have text editor.
+- Maxnote is not just basic text. We will have a text editor.
 
-# Tags
-- You can also add tags to your note to make it easier to find with searches or associate it with other notes you'll write.
-- In the sidebar, you can edit your tag name
-- You can also delete your tag
+# Scratch Pad
+- Maxnote provides a scratch pad on the home page. Users can write a simple note and save it automatically.
 
+# Profile Image
+- Implemented cloud storage (AWS S3 buckets) to allow users to upload and share photos faster.
